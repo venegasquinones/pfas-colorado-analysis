@@ -1,0 +1,3 @@
+Media,N_unique_sites,Sites_single_visit,Pct_single_visit,Sites_timeseries(>=2),Sites_>=4_visits,Median_visits_per_site,Max_visits
+Groundwater,676,646,95.6,30,26,1.0,41
+Surface Water,289,267,92.4,22,2,1.0,7

@@ -1,0 +1,76 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived datasets, please cite both the software and the paper."
+title: "Colorado PFAS monitoring database: analysis code and derived datasets"
+abstract: >-
+  Reproducible analysis of the Colorado Department of Public Health and Environment
+  PFAS database: 1872 groundwater and surface-water records covering up to 40 analytes.
+  Includes unit harmonization, detection and exceedance statistics against the 2024 EPA
+  NPDWR, temporal and seasonal coverage analysis, spatial hotspot ranking, and
+  Getis-Ord Gi* local clustering statistics.
+type: software
+license: MIT
+repository-code: "https://github.com/venegasquinones/pfas-colorado-analysis"
+url: "https://github.com/venegasquinones/pfas-colorado-analysis"
+keywords:
+  - PFAS
+  - PFOA
+  - PFOS
+  - groundwater
+  - surface water
+  - South Platte River
+  - Colorado
+  - spatial analysis
+  - Getis-Ord Gi*
+  - environmental monitoring
+authors:
+  - family-names: "Venegas-Quiñones"
+    given-names: "Héctor L."
+    affiliation: "Department of Civil and Environmental Engineering, Colorado School of Mines"
+  - family-names: "Garcia-Chevesich"
+    given-names: "Pablo A."
+    affiliation: "Colorado School of Mines; UNESCO Intergovernmental Hydrological Programme"
+  - family-names: "Guillen"
+    given-names: "Madeleine"
+    affiliation: "Universidad Nacional de San Agustín de Arequipa"
+  - family-names: "González"
+    given-names: "Edgard"
+    affiliation: "Universidad Nacional de San Agustín de Arequipa"
+  - family-names: "Ticona"
+    given-names: "Javier"
+    affiliation: "Universidad Nacional de San Agustín de Arequipa"
+  - family-names: "Díaz"
+    given-names: "José"
+    affiliation: "Universidad Nacional de San Agustín de Arequipa"
+  - family-names: "Zea"
+    given-names: "Julia"
+    affiliation: "Universidad Nacional de San Agustín de Arequipa"
+  - family-names: "Alejo"
+    given-names: "Francisco"
+    affiliation: "Universidad Nacional de San Agustín de Arequipa"
+  - family-names: "McCray"
+    given-names: "John E."
+    affiliation: "Colorado School of Mines"
+preferred-citation:
+  type: article
+  title: >-
+    A statewide review of the Colorado PFAS monitoring database: spatial hotspots,
+    temporal sparsity, and the case for systematic sampling of the South Platte River Basin
+  authors:
+    - family-names: "Venegas-Quiñones"
+      given-names: "Héctor L."
+    - family-names: "Garcia-Chevesich"
+      given-names: "Pablo A."
+    - family-names: "Guillen"
+      given-names: "Madeleine"
+    - family-names: "González"
+      given-names: "Edgard"
+    - family-names: "Ticona"
+      given-names: "Javier"
+    - family-names: "Díaz"
+      given-names: "José"
+    - family-names: "Zea"
+      given-names: "Julia"
+    - family-names: "Alejo"
+      given-names: "Francisco"
+    - family-names: "McCray"
+      given-names: "John E."

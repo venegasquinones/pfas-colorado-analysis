@@ -1,0 +1,73 @@
+Analyte,Long_Name,N_analyzed,N_detect,Detection_freq_pct,Median_detect_ngL,Mean_detect_ngL,P95_detect_ngL,Max_ngL,Media
+PFOA,Perfluorooctanoic acid,1547,1106,71.5,15.35,411.532,62.75,190000.0,Groundwater
+PFBS,Perfluorobutane sulfonic acid,1547,1087,70.3,16.0,118.242,57.126,60000.0,Groundwater
+PFHxS,Perfluorohexane sulfonic acid,1505,1066,70.8,7.895,53.366,126.25,16000.0,Groundwater
+PFOS,Perfluorooctane sulfonic acid,1547,1032,66.7,12.0,534.277,120.0,170000.0,Groundwater
+PFHxA,Perfluorohexanoic acid,1246,843,67.7,20.0,26.948,70.378,290.0,Groundwater
+PFBA,Perfluorobutanoic acid,1237,802,64.8,21.1,22.342,43.0,97.11,Groundwater
+PFPeA,Perfluoropentanoic acid,893,717,80.3,28.0,35.825,89.2,180.0,Groundwater
+PFHpA,Perfluoroheptanoic acid,967,711,73.5,10.0,13.445,32.9,200.0,Groundwater
+PFNA,Perfluorononanoic acid,1505,674,44.8,1.9,6.427,7.607,1400.0,Groundwater
+PFPeS,,893,434,48.6,1.6,2.844,11.35,35.5,Groundwater
+PFDA,Perfluorodecanoic acid,1274,393,30.8,1.6,3.04,5.92,390.0,Groundwater
+PFHpS,,893,306,34.3,1.2,1.205,2.0,3.0,Groundwater
+PFDoA,,893,194,21.7,1.7,1.597,2.0,3.8,Groundwater
+PFTriA,,893,190,21.3,1.7,1.548,2.0,3.24,Groundwater
+PFNS,,893,184,20.6,1.7,2.053,2.0,42.4,Groundwater
+NEtFOSAA,,1050,178,17.0,4.1,3.276,4.9,14.8,Groundwater
+PFDS,,893,175,19.6,1.7,1.734,2.0,11.0,Groundwater
+PFTeA,,893,163,18.3,1.7,1.626,2.0,2.5,Groundwater
+NMeFOSAA,,166,5,3.0,4.1,23.696,83.76,103.0,Groundwater
+F8_2_FTS,,166,1,0.6,2.9,2.9,2.9,2.9,Groundwater
+GenX,Hexafluoropropylene oxide dimer acid (HFPO-DA / GenX),390,1,0.3,350.0,350.0,350.0,350.0,Groundwater
+PFDoS,,893,0,0.0,,,,,Groundwater
+FOSA,Perfluorooctane sulfonamide,9,0,0.0,,,,,Groundwater
+FOSAA,,9,0,0.0,,,,,Groundwater
+ADONA,,893,0,0.0,,,,,Groundwater
+F6_2_FTS,,9,0,0.0,,,,,Groundwater
+PFHxDA,,9,0,0.0,,,,,Groundwater
+PFODA,,9,0,0.0,,,,,Groundwater
+F4_2_FTS,,9,0,0.0,,,,,Groundwater
+F11Cl_PF3OUdS,,893,0,0.0,,,,,Groundwater
+PFUnA,,9,0,0.0,,,,,Groundwater
+F9Cl_PF3ONS,,893,0,0.0,,,,,Groundwater
+PFBS,Perfluorobutane sulfonic acid,306,244,79.7,2.9,784.739,23.0,190000.0,Surface Water
+PFHxS,Perfluorohexane sulfonic acid,301,186,61.8,3.0,9.763,32.5,170.0,Surface Water
+PFOS,Perfluorooctane sulfonic acid,325,174,53.5,6.85,4384.507,61.0,760000.0,Surface Water
+PFHxA,Perfluorohexanoic acid,297,173,58.2,6.3,10.293,35.4,100.0,Surface Water
+PFOA,Perfluorooctanoic acid,325,170,52.3,5.65,655.479,27.65,110000.0,Surface Water
+PFNA,Perfluorononanoic acid,317,133,42.0,0.91,2.311,7.62,38.0,Surface Water
+PFDA,Perfluorodecanoic acid,301,107,35.5,0.88,1.403,3.18,14.0,Surface Water
+PFBA,Perfluorobutanoic acid,297,98,33.0,8.9,10.039,23.15,28.0,Surface Water
+PFHpA,Perfluoroheptanoic acid,6,3,50.0,1.4,2.42,4.64,5.0,Surface Water
+FOSA,Perfluorooctane sulfonamide,6,1,16.7,0.4,0.4,0.4,0.4,Surface Water
+PFPeS,,6,1,16.7,0.97,0.97,0.97,0.97,Surface Water
+PFPeA,Perfluoropentanoic acid,6,1,16.7,14.0,14.0,14.0,14.0,Surface Water
+PFTeA,,6,0,0.0,,,,,Surface Water
+PFNS,,6,0,0.0,,,,,Surface Water
+PFTriA,,6,0,0.0,,,,,Surface Water
+PFUnA,,6,0,0.0,,,,,Surface Water
+PFHpS,,6,0,0.0,,,,,Surface Water
+PFDoA,,6,0,0.0,,,,,Surface Water
+PFDoS,,6,0,0.0,,,,,Surface Water
+PFEESA,,6,0,0.0,,,,,Surface Water
+PFMBA,,6,0,0.0,,,,,Surface Water
+PFDS,,6,0,0.0,,,,,Surface Water
+NMeFOSA,,6,0,0.0,,,,,Surface Water
+NMeFOSAA,,6,0,0.0,,,,,Surface Water
+F6_2_FTS,,6,0,0.0,,,,,Surface Water
+GenX,Hexafluoropropylene oxide dimer acid (HFPO-DA / GenX),301,0,0.0,,,,,Surface Water
+F11Cl_PF3OUdS,,6,0,0.0,,,,,Surface Water
+F3_3_FTCA,,6,0,0.0,,,,,Surface Water
+ADONA,,6,0,0.0,,,,,Surface Water
+F4_2_FTS,,6,0,0.0,,,,,Surface Water
+F5_3_FTCA,,6,0,0.0,,,,,Surface Water
+F7_3_FTCA,,6,0,0.0,,,,,Surface Water
+NMeFOSE,,6,0,0.0,,,,,Surface Water
+F8_2_FTS,,6,0,0.0,,,,,Surface Water
+F9Cl_PF3ONS,,6,0,0.0,,,,,Surface Water
+NEtFOSA,,6,0,0.0,,,,,Surface Water
+NEtFOSE,,6,0,0.0,,,,,Surface Water
+NEtFOSAA,,6,0,0.0,,,,,Surface Water
+NFDHA,,6,0,0.0,,,,,Surface Water
+PFMPA,,6,0,0.0,,,,,Surface Water

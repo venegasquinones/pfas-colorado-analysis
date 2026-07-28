@@ -1,0 +1,27 @@
+# Regenerated intermediates (notebook 01 rebuilds these)
+data_clean/
+
+# GIS layers are 287 MB and third-party; see data/README.md
+data/gis/*
+!data/gis/.gitkeep
+
+# Figure PDFs are regenerable and total ~33 MB (one file is 26.8 MB)
+figures/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office lock files
+~$*

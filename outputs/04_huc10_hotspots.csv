@@ -1,0 +1,186 @@
+HUC10,HUC10_Name,n_samples,median_sum,max_sum,p90_sum,n_exceed_2024,Media
+1102000403,Chico Creek,1,870000.0,870000.0,870000.0,1,Surface Water
+1019000302,Sand Creek,23,9.0,205000.0,1119.4000000000003,12,Groundwater
+1102000303,Middle Fountain Creek,144,35.0,174000.0,284.3000000000005,113,Groundwater
+1102000301,Monument Creek,9,3.16,121000.0,24226.32800000002,3,Groundwater
+1019000304,Big Dry Creek-South Platte River,120,31.0,38100.0,67.1000000000001,90,Groundwater
+1019000303,Cherry Creek-South Platte River,553,19.565,34900.0,91.0,321,Groundwater
+1019000604,Headwaters Little Thompson River,1,16500.0,16500.0,16500.0,1,Groundwater
+1019000504,Headwaters Boulder Creek,183,19.7,1410.0,54.160000000000004,103,Groundwater
+1019000209,Little Dry Creek-South Platte River,130,32.0,1085.0,45.10000000000001,122,Groundwater
+1401000516,Big Salt Wash-Colorado River,3,4.0,963.0,771.2,1,Groundwater
+1102000303,Middle Fountain Creek,6,23.4,826.0,494.5,3,Surface Water
+1102000202,Outlet Fourmile Creek,1,650.0,650.0,650.0,1,Groundwater
+1019000302,Sand Creek,13,77.0,159.0,147.20000000000002,13,Surface Water
+1019000207,Chatfield Lake-South Platte River,4,73.5,115.0,103.0,4,Groundwater
+1408020201,Upper McElmo Creek,20,8.850000000000001,76.0,10.41,14,Groundwater
+1019000304,Big Dry Creek-South Platte River,56,17.65,74.0,42.5,47,Surface Water
+1019000404,Lower Clear Creek,15,18.3,53.1,35.31999999999999,12,Surface Water
+1102000304,Lower Fountain Creek,1,43.0,43.0,43.0,1,Groundwater
+1401000401,Upper Roaring Fork River,1,41.3,41.3,41.3,1,Groundwater
+1019000203,Outlet North Fork South Platte River,3,0.0,40.0,32.0,1,Groundwater
+1019000305,Beebe Seep Canal,4,26.5,39.0,35.400000000000006,4,Groundwater
+1405000104,Oak Creek-Yampa River,5,3.4,39.0,27.800000000000004,2,Groundwater
+1019000404,Lower Clear Creek,21,0.0,36.7,25.7,4,Groundwater
+1019000507,Boulder Creek-Saint Vrain Creek,5,12.55,36.0,30.240000000000002,3,Groundwater
+1019000504,Headwaters Boulder Creek,17,1.72,35.5,18.720000000000006,6,Surface Water
+1401000301,Gore Creek,10,8.75,35.2,20.979999999999993,6,Groundwater
+1102000304,Lower Fountain Creek,4,34.0,35.0,34.7,4,Surface Water
+1019000708,Horsetooth Reservoir-Cache la Poudre River,2,27.85,34.0,32.77,2,Groundwater
+1102000301,Monument Creek,1,32.0,32.0,32.0,1,Surface Water
+1401000202,Snake River,3,0.92,30.4,24.504,1,Groundwater
+1019000306,Little Dry Creek-South Platte River,1,30.0,30.0,30.0,1,Groundwater
+1019000208,Bear Creek,36,6.6,24.2,18.950000000000003,13,Groundwater
+1019000710,Coalbank Creek-Cache la Poudre River,1,24.0,24.0,24.0,1,Surface Water
+1019000306,Little Dry Creek-South Platte River,1,22.0,22.0,22.0,1,Surface Water
+1401000204,Upper Blue River,5,0.48,21.6,13.284000000000002,1,Groundwater
+1401000306,Lower Eagle River,2,10.5,21.0,18.9,1,Groundwater
+1102000212,Saint Charles River-Arkansas River,1,20.8,20.8,20.8,1,Groundwater
+1019001209,City of Sterling-South Platte River,13,9.5,20.7,14.100000000000001,7,Groundwater
+1019000309,Lost Creek,6,0.0,20.4,10.2,1,Groundwater
+1408010115,Lower Los Pinos River,7,3.4,18.3,16.68,2,Groundwater
+1019000305,Beebe Seep Canal,1,18.1,18.1,18.1,1,Surface Water
+1102000507,Dye Reservoir-Arkansas River,9,3.2,17.4,10.680000000000001,3,Groundwater
+1019000506,Coal Creek-Boulder Creek,9,2.6,17.0,10.040000000000003,2,Surface Water
+1102000212,Saint Charles River-Arkansas River,3,3.1,16.6,13.900000000000002,1,Surface Water
+1019000303,Cherry Creek-South Platte River,5,15.6,16.5,16.18,4,Surface Water
+1019000402,Middle Clear Creek,1,15.1,15.1,15.1,1,Groundwater
+1019000202,Headwaters North Fork South Platte River,7,5.5,14.6,12.5,2,Groundwater
+1401000102,Fraser River,21,4.199999999999999,13.4,10.2,3,Groundwater
+1019000209,Little Dry Creek-South Platte River,8,6.75,12.9,12.76,4,Surface Water
+1408010114,Middle Los Pinos River,5,8.0,12.5,10.98,2,Groundwater
+1102000107,Trout Creek-Arkansas River,10,0.0,11.6,1.9249999999999963,1,Groundwater
+1019001210,Lewis Creek-South Platte River,1,11.5,11.5,11.5,1,Surface Water
+1102000503,Chicosa Creek-Arkansas River,2,10.2,11.5,11.24,2,Surface Water
+1102000209,Dry Creek-Arkansas River,11,1.83,11.2,10.0,2,Surface Water
+1102000509,Anderson Arroyo-Arkansas River,36,6.25,10.6,8.649999999999999,7,Groundwater
+1102000503,Chicosa Creek-Arkansas River,1,10.6,10.6,10.6,1,Groundwater
+1102000302,Upper Fountain Creek,1,10.3,10.3,10.3,1,Groundwater
+1019000208,Bear Creek,7,5.800000000000001,10.2,9.0,2,Surface Water
+1102000402,Black Squirrel Creek,8,0.0,9.7,7.459999999999999,1,Groundwater
+1019000507,Boulder Creek-Saint Vrain Creek,4,0.75,9.3,6.960000000000002,1,Surface Water
+1402000501,Tongue Creek-Gunnison River,1,9.2,9.2,9.2,1,Groundwater
+1408010408,Outlet Florida River,2,4.0,8.0,7.2,0,Surface Water
+1102000111,Currant Creek-Tallahassee Creek,1,7.9,7.9,7.9,0,Groundwater
+1019000707,Rabbit Creek-North Fork Cache la Poudre River,2,4.155,7.5,6.831,0,Groundwater
+1019000201,Trout Creek-West Creek,7,2.2,7.1,6.98,0,Groundwater
+1019000606,Outlet Big Thompson River,3,2.5,6.8,5.94,0,Surface Water
+1102000914,Neenoshe Reservoir-Arkansas River,1,6.300000000000001,6.300000000000001,6.300000000000001,0,Surface Water
+1102000102,Headwaters Arkansas River,12,0.0,5.5,1.5690000000000004,0,Surface Water
+1401000201,Headwaters Blue River,2,2.95,4.8,4.43,0,Groundwater
+1401000103,Headwaters Colorado River,4,1.95,4.6,4.39,0,Groundwater
+1019000403,Ralston Creek,1,4.0,4.0,4.0,0,Groundwater
+1401000115,Big Alkali Creek-Colorado River,1,3.8,3.8,3.8,0,Groundwater
+1401000205,Middle Blue River,4,2.3,3.6,3.4200000000000004,0,Groundwater
+1019000207,Chatfield Lake-South Platte River,2,1.7,3.4,3.06,0,Surface Water
+1401000102,Fraser River,4,2.5,3.0,2.97,0,Surface Water
+1401000301,Gore Creek,2,1.49,2.98,2.682,0,Surface Water
+1401000516,Big Salt Wash-Colorado River,2,2.35,2.7,2.6300000000000003,0,Surface Water
+1401000201,Headwaters Blue River,1,2.6,2.6,2.6,0,Surface Water
+1102000109,Big Cottonwood Creek-Arkansas River,3,0.0,2.2,1.7600000000000002,0,Surface Water
+1401000306,Lower Eagle River,2,1.54,2.08,1.972,0,Surface Water
+1102000104,Clear Creek-Arkansas River,1,2.04,2.04,2.04,0,Groundwater
+1401000408,Lower Roaring Fork River,3,1.57,1.91,1.8419999999999999,0,Groundwater
+1401000303,Middle Eagle River,2,1.6,1.9,1.8399999999999999,0,Surface Water
+1019000710,Coalbank Creek-Cache la Poudre River,2,0.95,1.9,1.71,0,Groundwater
+1401000105,Little Muddy Creek-Colorado River,1,1.69,1.69,1.69,0,Surface Water
+1301000207,City of Alamosa-Rio Grande,1,1.6,1.6,1.6,0,Groundwater
+1401000519,McDonald Creek-Colorado River,1,1.59,1.59,1.59,0,Surface Water
+1019000403,Ralston Creek,2,0.785,1.57,1.413,0,Surface Water
+1401000303,Middle Eagle River,3,1.0,1.55,1.44,0,Groundwater
+1102001103,Barron Creek-Big Sandy Creek,6,0.0,1.44,1.3599999999999999,0,Groundwater
+1401000304,Brush Creek,1,1.4,1.4,1.4,0,Groundwater
+1019000503,Left Hand Creek,3,0.0,1.3,1.04,0,Surface Water
+1408010114,Middle Los Pinos River,3,0.81,1.3,1.202,0,Surface Water
+1019000604,Headwaters Little Thompson River,2,0.65,1.3,1.1700000000000002,0,Surface Water
+1402000606,Lower Uncompahgre River,1,1.27,1.27,1.27,0,Surface Water
+1019000505,South Boulder Creek,4,0.0,1.24,0.8680000000000002,0,Surface Water
+1408010405,Electra Lake-Animas River,3,0.0,1.1,0.8800000000000001,0,Groundwater
+1019000606,Outlet Big Thompson River,1,1.1,1.1,1.1,0,Groundwater
+1401000203,Tenmile Creek,5,0.0,1.1,0.6600000000000001,0,Groundwater
+1401000515,Sink Creek-Colorado River,3,0.65,1.0,0.93,0,Surface Water
+1402000405,Outlet North Fork Gunnison River,1,1.0,1.0,1.0,0,Groundwater
+1401000410,Outlet Roaring Fork River,1,0.88,0.88,0.88,0,Surface Water
+1402000602,Upper Uncompahgre River,3,0.0,0.86,0.6880000000000001,0,Groundwater
+1408010409,Middle Animas Valley,4,0.415,0.86,0.851,0,Surface Water
+1019000206,West Plum Creek,2,0.39,0.78,0.7020000000000001,0,Surface Water
+1402000508,Outlet Gunnison River,2,0.355,0.71,0.639,0,Surface Water
+1102000208,Pueblo Reservoir-Arkansas River,4,0.0,0.62,0.4340000000000001,0,Surface Water
+1102000106,South Arkansas River,2,0.3,0.6,0.54,0,Surface Water
+1102000102,Headwaters Arkansas River,7,0.0,0.52,0.20800000000000018,0,Groundwater
+1019000708,Horsetooth Reservoir-Cache la Poudre River,2,0.255,0.51,0.459,0,Surface Water
+1102001006,Frijole Creek-Purgatoire River,1,0.47,0.47,0.47,0,Surface Water
+1025000107,Spring Canyon-Arikaree River,2,0.0,0.0,0.0,0,Groundwater
+1402000405,Outlet North Fork Gunnison River,1,0.0,0.0,0.0,0,Surface Water
+1402000207,Soap Creek-Blue Mesa Reservoir,2,0.0,0.0,0.0,0,Surface Water
+1402000204,Beaver Creek-Blue Mesa Reservoir,1,0.0,0.0,0.0,0,Surface Water
+1402000202,South Beaver Creek-Gunnison River,2,0.0,0.0,0.0,0,Surface Water
+1402000102,East River,2,0.0,0.0,0.0,0,Surface Water
+1402000101,Taylor River,1,0.0,0.0,0.0,0,Surface Water
+1025000309,Bonny Creek,1,0.0,0.0,0.0,0,Groundwater
+1025000310,Bonny Reservoir-South Fork Republican River,1,0.0,0.0,0.0,0,Groundwater
+1401000513,Big Creek-Plateau Creek,5,0.0,0.0,0.0,0,Surface Water
+1401000512,Vega Reservoir-Plateau Creek,1,0.0,0.0,0.0,0,Surface Water
+1102000103,Cottonwood Creek,3,0.0,0.0,0.0,0,Groundwater
+1102000106,South Arkansas River,4,0.0,0.0,0.0,0,Groundwater
+1102000401,Brackett Creek-Black Squirrel Creek,7,0.0,0.0,0.0,0,Groundwater
+1401000205,Middle Blue River,2,0.0,0.0,0.0,0,Surface Water
+1402000507,Kannah Creek-Gunnison River,5,0.0,0.0,0.0,0,Surface Water
+1019000501,South Saint Vrain Creek,2,0.0,0.0,0.0,0,Surface Water
+1401000109,Sheephorn Creek-Colorado River,1,0.0,0.0,0.0,0,Surface Water
+1408010115,Lower Los Pinos River,1,0.0,0.0,0.0,0,Surface Water
+1408010701,Upper Mancos River,7,0.0,0.0,0.0,0,Surface Water
+1019000307,Headwaters Box Elder Creek,3,0.0,0.0,0.0,0,Groundwater
+1019000503,Left Hand Creek,3,0.0,0.0,0.0,0,Groundwater
+1408010406,Lightner Creek-Animas River,2,0.0,0.0,0.0,0,Surface Water
+1408010405,Electra Lake-Animas River,1,0.0,0.0,0.0,0,Surface Water
+1408010402,Cascade Creek,1,0.0,0.0,0.0,0,Surface Water
+1408010401,Headwaters Animas River,1,0.0,0.0,0.0,0,Surface Water
+1019001002,Comanche Creek,1,0.0,0.0,0.0,0,Groundwater
+1402000601,Cow Creek,1,0.0,0.0,0.0,0,Surface Water
+1408010112,Vallecito Creek,1,0.0,0.0,0.0,0,Surface Water
+1408010104,Pagosa Springs-San Juan River,1,0.0,0.0,0.0,0,Surface Water
+1405000705,Dripping Rock Creek-White River,1,0.0,0.0,0.0,0,Surface Water
+1405000105,Trout Creek-Yampa River,1,0.0,0.0,0.0,0,Surface Water
+1019001212,Cottonwood Creek-South Platte River,1,0.0,0.0,0.0,0,Groundwater
+1402000603,Middle Uncompahgre River,2,0.0,0.0,0.0,0,Surface Water
+1402000602,Upper Uncompahgre River,3,0.0,0.0,0.0,0,Surface Water
+1102000804,Middle Horse Creek,4,0.0,0.0,0.0,0,Groundwater
+1401000106,Troublesome Creek-Colorado River,3,0.0,0.0,0.0,0,Surface Water
+1401000107,Muddy Creek,1,0.0,0.0,0.0,0,Surface Water
+1403000202,Headwaters Dolores River,2,0.0,0.0,0.0,0,Groundwater
+1102000104,Clear Creek-Arkansas River,1,0.0,0.0,0.0,0,Surface Water
+1102000103,Cottonwood Creek,3,0.0,0.0,0.0,0,Surface Water
+1403000301,Upper San Miguel River,2,0.0,0.0,0.0,0,Groundwater
+1405000503,Coal Creek-White River,6,0.0,0.0,0.0,0,Groundwater
+1405000601,Headwaters Piceance Creek,1,0.0,0.0,0.0,0,Groundwater
+1019000701,South Fork Cache la Poudre River,1,0.0,0.0,0.0,0,Surface Water
+1408010112,Vallecito Creek,2,0.0,0.0,0.0,0,Groundwater
+1019000605,Dry Creek-Little Thompson River,1,0.0,0.0,0.0,0,Surface Water
+1408010404,Hermosa Creek,1,0.0,0.0,0.0,0,Groundwater
+1019000603,Buckhorn Creek,1,0.0,0.0,0.0,0,Surface Water
+1019000602,Headwaters Big Thompson River,1,0.0,0.0,0.0,0,Surface Water
+1019000601,North Fork Big Thompson River,1,0.0,0.0,0.0,0,Surface Water
+1018000105,Michigan River,1,0.0,0.0,0.0,0,Surface Water
+1018001001,Grace Creek-Laramie River,1,0.0,0.0,0.0,0,Surface Water
+1019000205,East Plum Creek,1,0.0,0.0,0.0,0,Surface Water
+1102000107,Trout Creek-Arkansas River,1,0.0,0.0,0.0,0,Surface Water
+1102000204,Eightmile Creek-Arkansas River,1,0.0,0.0,0.0,0,Surface Water
+1019000401,Upper Clear Creek,3,0.0,0.0,0.0,0,Surface Water
+1403000103,Little Dolores River,1,0.0,0.0,0.0,0,Groundwater
+1102000907,John Martin Reservoir-Arkansas River,7,0.0,0.0,0.0,0,Groundwater
+1401000104,Williams Fork,4,0.0,0.0,0.0,0,Surface Water
+1401000103,Headwaters Colorado River,4,0.0,0.0,0.0,0,Surface Water
+1102000912,Kiowa Creek,2,0.0,0.0,0.0,0,Groundwater
+1301000207,City of Alamosa-Rio Grande,1,0.0,0.0,0.0,0,Surface Water
+1102001206,Lower Rush Creek,5,0.0,0.0,0.0,0,Groundwater
+1401000106,Troublesome Creek-Colorado River,1,0.0,0.0,0.0,0,Groundwater
+1401000406,Middle Roaring Fork River,4,0.0,0.0,0.0,0,Groundwater
+1401000407,Cyrstal River,2,0.0,0.0,0.0,0,Groundwater
+1402000102,East River,2,0.0,0.0,0.0,0,Groundwater
+1102000302,Upper Fountain Creek,1,0.0,0.0,0.0,0,Surface Water
+1402000202,South Beaver Creek-Gunnison River,1,0.0,0.0,0.0,0,Groundwater
+1402000604,Happy Canyon Creek-Uncompahgre River,1,0.0,0.0,0.0,0,Groundwater
+1102000211,Headwaters Saint Charles River,1,0.0,0.0,0.0,0,Surface Water
+1102000210,Greenhorn Creek,1,0.0,0.0,0.0,0,Surface Water
+1408010702,Middle Mancos River,4,0.0,0.0,0.0,0,Surface Water

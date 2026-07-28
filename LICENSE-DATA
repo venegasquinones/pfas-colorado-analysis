@@ -1,0 +1,26 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This licence covers the DERIVED DATA and FIGURES in this repository, namely the
+contents of outputs/ and figures/.
+
+  Copyright (c) 2026 Héctor L. Venegas-Quiñones and co-authors.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+SCOPE NOTES
+
+  Code (src/, tools/, notebooks/, run_all.py, verify_claims.py) is licensed
+  separately under the MIT License; see LICENSE.
+
+  Raw data (data/raw/) are public records compiled and published by the Colorado
+  Department of Public Health and Environment (CDPHE). They are redistributed
+  here unmodified. CDPHE is the source of those records and should be cited as
+  such; the authors of this repository claim no ownership over them.
+
+  The GIS layers referenced in data/README.md are third-party products and are
+  NOT distributed here. Each retains its own licence and provenance.

@@ -1,0 +1,28 @@
+# conda env create -f environment.yml
+# conda activate pfas-colorado
+name: pfas-colorado
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pandas=2.3.3
+  - numpy=2.3.5
+  - geopandas=1.1.2
+  - shapely=2.1.2
+  - fiona=1.10.1
+  - pyproj=3.7.2
+  - matplotlib=3.11.0
+  - seaborn=0.13.2
+  - scipy=1.16.3
+  - xlrd=2.0.2          # required: the source tables are legacy OLE2/BIFF .xls
+  - openpyxl=3.1.5
+  - esda=2.10.0         # pin: permutation RNG stream is not stable across versions
+  - libpysal=4.15.0     # pin: KNN tie-breaking is not stable across versions
+  - mapclassify=2.10.0
+  - contextily=1.7.0
+  - jupyter
+  - nbformat=5.10.4
+  - nbclient
+  - pip
+  - pip:
+      - python-docx==1.2.0
